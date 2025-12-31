@@ -1,0 +1,18 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/community/page": "app/community/page.js",
+  "/dashboard/community/page": "app/dashboard/community/page.js",
+  "/dashboard/history/page": "app/dashboard/history/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/profile/page": "app/dashboard/profile/page.js",
+  "/dashboard/routes/page": "app/dashboard/routes/page.js",
+  "/dashboard/safe-havens/page": "app/dashboard/safe-havens/page.js",
+  "/dashboard/settings/page": "app/dashboard/settings/page.js",
+  "/history/page": "app/history/page.js",
+  "/login/page": "app/login/page.js",
+  "/onboarding/page": "app/onboarding/page.js",
+  "/page": "app/page.js",
+  "/panic/page": "app/panic/page.js",
+  "/profile-setup/page": "app/profile-setup/page.js",
+  "/safe-havens/page": "app/safe-havens/page.js"
+}

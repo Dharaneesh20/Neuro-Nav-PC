@@ -1,0 +1,202 @@
+/* [project]/src/styles/globals.css [app-client] (css) */
+@tailwind base;
+
+@tailwind components;
+
+@tailwind utilities;
+
+:root {
+  --primary-teal: #4ecdc4;
+  --primary-teal-dark: #3aaba3;
+  --primary-teal-light: #7fdbd4;
+  --secondary-lavender: #b8a8d6;
+  --secondary-lavender-dark: #9986c2;
+  --secondary-lavender-light: #d4c9e8;
+  --accent-coral: #ff6b6b;
+  --accent-coral-dark: #e55555;
+  --success-green: #6fcf97;
+  --warning-yellow: #ffd93d;
+  --neutral-bg: #f7f7f7;
+  --neutral-card: #fff;
+  --neutral-border: #e0e0e0;
+  --neutral-text: #2d3748;
+  --neutral-text-light: #718096;
+  --dark-bg: #1a202c;
+  --dark-card: #2d3748;
+  --dark-border: #4a5568;
+  --dark-text: #f7fafc;
+  --dark-text-muted: #a0aec0;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 3px #00000014;
+  --shadow-md: 0 4px 6px #0000001a;
+  --shadow-lg: 0 10px 15px #0000001a;
+  --shadow-xl: 0 20px 25px #00000026;
+  --glass-bg: #ffffffb3;
+  --glass-border: #ffffff80;
+  --glass-blur: 20px;
+}
+
+[data-theme="dark"] {
+  --neutral-bg: var(--dark-bg);
+  --neutral-card: var(--dark-card);
+  --neutral-border: var(--dark-border);
+  --neutral-text: var(--dark-text);
+  --neutral-text-light: var(--dark-text-muted);
+  --glass-bg: #2d374899;
+  --glass-border: #ffffff1a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--neutral-bg);
+  color: var(--neutral-text);
+  font-family: Work Sans, sans-serif;
+  transition: background-color .3s, color .3s;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--neutral-text);
+  font-family: Inter, sans-serif;
+  font-weight: 700;
+}
+
+.glass-panel {
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.card {
+  background: var(--neutral-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--neutral-border);
+  padding: 20px;
+  transition: all .3s cubic-bezier(.4, 0, .2, 1);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-teal);
+  transform: translateY(-4px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-teal), var(--primary-teal-dark));
+  color: #fff;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  border: none;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  font-weight: 600;
+  transition: all .2s;
+  display: inline-flex;
+  box-shadow: 0 4px 12px #4ecdc44d;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px #4ecdc480;
+}
+
+.btn-secondary {
+  border: 2px solid var(--neutral-border);
+  color: var(--neutral-text);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  background: none;
+  padding: 12px 24px;
+  font-weight: 600;
+  transition: all .2s;
+}
+
+.btn-secondary:hover {
+  border-color: var(--primary-teal);
+  color: var(--primary-teal);
+  background: #4ecdc40d;
+}
+
+.btn-panic {
+  background: var(--accent-coral);
+  color: #fff;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  border: none;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 32px;
+  font-size: 1.125rem;
+  font-weight: 800;
+  animation: 2s infinite pulse-coral;
+  display: flex;
+  box-shadow: 0 4px 12px #ff6b6b66;
+}
+
+@keyframes pulse-coral {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 #ff6b6bb3;
+  }
+
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px #ff6b6b00;
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 #ff6b6b00;
+  }
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--primary-teal), var(--secondary-lavender));
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+
+.flex-center {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+input, select, textarea {
+  background: var(--neutral-bg);
+  border: 2px solid var(--neutral-border);
+  border-radius: var(--radius-md);
+  width: 100%;
+  color: var(--neutral-text);
+  padding: 12px 16px;
+  font-family: inherit;
+  transition: border-color .2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--primary-teal);
+  outline: none;
+  box-shadow: 0 0 0 3px #4ecdc433;
+}
+
+.container-max {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/*# sourceMappingURL=src_styles_globals_47180df9.css.map*/

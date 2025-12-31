@@ -1,0 +1,27 @@
+# Netlify / Vercel
+.next/
+out/
+build/
+dist/
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Android
+android/local.properties
+android/.gradle
+android/app/build
+android/build
+*.iml
+.idea/
+.gradle/
+*.log
