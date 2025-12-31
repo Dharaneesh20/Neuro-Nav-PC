@@ -2374,3 +2374,24 @@ FAM | META SEQ | SST SEQ         | RANGE
   0 | 00001902 | 00001901 SST    |                        [=======================================================================]     | 3aefa6fd5cf2deb4-f42f94001fcb5351 (0 MiB, fresh)
   1 | 00001903 | 00001899 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
   2 | 00001904 | 00001900 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
+Time 2025-12-31T20:38:02.942536Z
+Commit 00001910 4 keys in 10ms 347µs 500ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00001908 | 00001907 SST    |                        [=======================================================================]     | 3aefa6fd5cf2deb4-f42f94001fcb5351 (0 MiB, fresh)
+  1 | 00001909 | 00001905 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
+  2 | 00001910 | 00001906 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
+Time 2025-12-31T20:41:27.5494963Z
+Commit 00001916 4 keys in 11ms 864µs 700ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00001914 | 00001913 SST    |                        [=======================================================================]     | 3aefa6fd5cf2deb4-f42f94001fcb5351 (0 MiB, fresh)
+  1 | 00001915 | 00001911 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
+  2 | 00001916 | 00001912 SST    |                         O                                                                            | 3ffdfb3b7d50fcf1-3ffdfb3b7d50fcf1 (0 MiB, fresh)
+Time 2025-12-31T20:44:22.942601Z
+Commit 00001925 7651 keys in 60ms 359µs 200ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00001923 | 00001922 SST    |                        [=======================================================================]     | 3aefa6fd5cf2deb4-f42f94001fcb5351 (0 MiB, fresh)
+  2 | 00001924 | 00001918 SST    |                          [=======================]                                                   | 40008be46b67bd70-7ff621f3be1a0191 (5 MiB, fresh)
+  2 | 00001924 | 00001917 SST    | [=======================]                                                                            | 0016e06fd22487aa-3ffdfb3b7d50fcf1 (5 MiB, fresh)
+  2 | 00001924 | 00001920 SST    |                                                                            [=======================] | c0154df002c1050f-fffaf23060127973 (6 MiB, fresh)
+  2 | 00001924 | 00001919 SST    |                                                   [=======================]                          | 8007f1ba5d2d4ad9-bfe2f54c2cc94591 (6 MiB, fresh)
+  1 | 00001925 | 00001921 SST    | [==================================================================================================] | 0005f94bce85c426-fffaf23060127973 (2 MiB, fresh)
